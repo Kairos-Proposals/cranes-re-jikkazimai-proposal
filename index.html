@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ご提案書 | 実家整理・売却相談LP制作 - Kairos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper: #F1EEE3;
+  --paper-deep: #E8E3D4;
+  --ink: #2B2723;
+  --ink-soft: #5C554C;
+  --ink-faint: #948C7E;
+  --moss: #5F6F52;
+  --moss-deep: #46543B;
+  --clay: #8B5A4B;
+  --line: #D8D0BF;
+  --white: #FAF8F3;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Zen Kaku Gothic New',sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.9;
+  font-weight:400;
+  overflow-x:hidden;
+}
+.font-mincho{font-family:'Shippori Mincho',serif;}
+
+/* ===== レイアウト共通 ===== */
+.wrap{max-width:920px;margin:0 auto;padding:0 32px;}
+section{position:relative;}
+
+/* ===== ヘッダー ===== */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(241,238,227,0.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  padding:18px 32px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.header-logo{font-family:'Shippori Mincho',serif;font-size:17px;font-weight:600;letter-spacing:0.08em;color:var(--ink);}
+.header-logo span{color:var(--moss);}
+.header-tag{font-size:10px;letter-spacing:0.2em;color:var(--ink-faint);text-transform:uppercase;}
+
+/* ===== ヒーロー ===== */
+.hero{
+  padding:180px 0 120px;
+  position:relative;
+}
+.hero-noren{
+  position:absolute;
+  top:100px;right:40px;
+  writing-mode:vertical-rl;
+  font-family:'Shippori Mincho',serif;
+  font-size:15px;
+  letter-spacing:0.4em;
+  color:var(--moss);
+  opacity:0.55;
+  display:flex;align-items:center;gap:10px;
+}
+.hero-noren::before{content:'';width:1px;height:60px;background:var(--moss);opacity:0.4;}
+.hero-meta{
+  font-size:11px;letter-spacing:0.14em;color:var(--ink-faint);
+  margin-bottom:28px;
+  display:flex;gap:24px;flex-wrap:wrap;
+}
+.hero-meta strong{color:var(--ink-soft);font-weight:500;}
+.hero-title{
+  font-family:'Shippori Mincho',serif;
+  font-size:clamp(32px,5.2vw,56px);
+  font-weight:600;
+  line-height:1.5;
+  margin-bottom:32px;
+  max-width:680px;
+}
+.hero-title em{
+  font-style:normal;color:var(--moss-deep);
+  position:relative;
+}
+.hero-lead{
+  font-size:15px;
+  line-height:2.1;
+  color:var(--ink-soft);
+  max-width:560px;
+}
+
+/* ===== セクション共通 ===== */
+.section{padding:88px 0;border-top:1px solid var(--line);}
+.section-eyebrow{
+  writing-mode:vertical-rl;
+  font-family:'Shippori Mincho',serif;
+  font-size:13px;
+  letter-spacing:0.5em;
+  color:var(--clay);
+  position:absolute;
+  left:-8px;top:88px;
+  opacity:0.75;
+}
+.section-inner{padding-left:56px;}
+.section-title{
+  font-family:'Shippori Mincho',serif;
+  font-size:clamp(24px,3.2vw,34px);
+  font-weight:600;
+  margin-bottom:20px;
+  line-height:1.6;
+}
+.section-desc{
+  font-size:14px;color:var(--ink-soft);max-width:600px;margin-bottom:48px;
+  line-height:2;
+}
+
+/* ===== 課題理解：カード ===== */
+.problem-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+.problem-card{background:var(--white);padding:32px 30px;}
+.problem-num{font-family:'Shippori Mincho',serif;font-size:12px;color:var(--clay);letter-spacing:0.1em;margin-bottom:14px;}
+.problem-head{font-size:16px;font-weight:500;margin-bottom:12px;}
+.problem-body{font-size:13px;color:var(--ink-soft);line-height:1.9;}
+
+/* ===== 提案する構成：フロー ===== */
+.flow-list{display:flex;flex-direction:column;}
+.flow-item{
+  display:grid;grid-template-columns:64px 1fr;gap:24px;
+  padding:28px 0;border-bottom:1px solid var(--line);
+}
+.flow-item:first-child{border-top:1px solid var(--line);}
+.flow-num{font-family:'Shippori Mincho',serif;font-size:26px;color:var(--moss);font-weight:600;}
+.flow-name{font-size:10px;letter-spacing:0.16em;color:var(--ink-faint);text-transform:uppercase;margin-bottom:8px;}
+.flow-title{font-size:17px;font-weight:500;margin-bottom:10px;}
+.flow-desc{font-size:13px;color:var(--ink-soft);line-height:1.9;max-width:520px;}
+
+/* ===== デザイン方向性 ===== */
+.design-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:1px solid var(--line);margin-bottom:40px;}
+.design-item{background:var(--white);padding:28px 24px;}
+.design-label{font-size:10px;letter-spacing:0.14em;color:var(--clay);text-transform:uppercase;margin-bottom:10px;}
+.design-value{font-size:14px;color:var(--ink);line-height:1.8;}
+.swatch-row{display:flex;gap:10px;margin-bottom:40px;}
+.swatch{flex:1;height:56px;border-radius:2px;position:relative;}
+.swatch span{position:absolute;bottom:6px;left:8px;font-size:9px;color:rgba(255,255,255,0.85);letter-spacing:0.05em;}
+
+/* ===== 実績 ===== */
+.work-list{display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line);}
+.work-item{
+  background:var(--white);padding:26px 28px;
+  display:flex;justify-content:space-between;align-items:center;
+  text-decoration:none;color:var(--ink);
+  transition:background 0.2s;
+}
+.work-item:hover{background:var(--paper-deep);}
+.work-name{font-size:15px;font-weight:500;margin-bottom:4px;}
+.work-tag{font-size:11px;color:var(--ink-faint);letter-spacing:0.04em;}
+.work-arrow{font-family:'Shippori Mincho',serif;font-size:20px;color:var(--moss);}
+
+/* ===== お見積もり ===== */
+.quote-box{
+  background:var(--white);border:1px solid var(--line);
+  padding:40px 44px;
+}
+.quote-row{
+  display:flex;justify-content:space-between;align-items:baseline;
+  padding:14px 0;border-bottom:1px solid var(--line);
+  font-size:14px;
+}
+.quote-row:last-of-type{border-bottom:none;}
+.quote-label{color:var(--ink-soft);}
+.quote-value{font-family:'Shippori Mincho',serif;font-weight:600;color:var(--ink);}
+.quote-total{
+  display:flex;justify-content:space-between;align-items:baseline;
+  margin-top:20px;padding-top:20px;border-top:2px solid var(--moss);
+}
+.quote-total .quote-label{font-size:15px;font-weight:500;color:var(--ink);}
+.quote-total .quote-value{font-size:26px;color:var(--moss-deep);}
+.quote-note{font-size:12px;color:var(--ink-faint);margin-top:24px;line-height:1.8;}
+
+/* ===== 追加のご相談 ===== */
+.extra-list{list-style:none;}
+.extra-list li{
+  font-size:13px;color:var(--ink-soft);padding:10px 0 10px 22px;
+  position:relative;border-bottom:1px solid var(--line);
+}
+.extra-list li::before{content:'—';position:absolute;left:0;color:var(--clay);}
+
+/* ===== クロージング ===== */
+.closing{
+  padding:100px 0 120px;text-align:center;
+}
+.closing-title{
+  font-family:'Shippori Mincho',serif;
+  font-size:clamp(22px,3.4vw,32px);
+  font-weight:600;margin-bottom:24px;line-height:1.7;
+}
+.closing-desc{font-size:14px;color:var(--ink-soft);max-width:480px;margin:0 auto 8px;line-height:2;}
+.closing-sign{
+  margin-top:56px;font-family:'Shippori Mincho',serif;
+  font-size:15px;color:var(--ink-soft);letter-spacing:0.06em;
+}
+
+footer{
+  border-top:1px solid var(--line);padding:32px;text-align:center;
+  font-size:11px;color:var(--ink-faint);letter-spacing:0.06em;
+}
+
+/* ===== スクロールリビール ===== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity 0.8s ease, transform 0.8s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+
+@media(max-width:760px){
+  .wrap{padding:0 22px;}
+  header{padding:16px 20px;}
+  .hero{padding:140px 0 80px;}
+  .hero-noren{display:none;}
+  .section{padding:64px 0;}
+  .section-eyebrow{display:none;}
+  .section-inner{padding-left:0;}
+  .problem-grid{grid-template-columns:1fr;}
+  .flow-item{grid-template-columns:44px 1fr;gap:16px;}
+  .design-grid{grid-template-columns:1fr;}
+  .swatch-row{flex-wrap:wrap;}
+  .swatch{min-width:45%;}
+  .work-item{flex-direction:column;align-items:flex-start;gap:8px;}
+  .quote-box{padding:28px 24px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-logo">Kairos <span>Web Production</span></div>
+  <div class="header-tag">Proposal</div>
+</header>
+
+<section class="hero wrap">
+  <div class="hero-noren">実家、しまう。</div>
+  <p class="hero-meta">
+    <span><strong>ご提案先</strong> cranes-re 様</span>
+    <span><strong>案件</strong> 実家整理・売却相談LP制作</span>
+    <span><strong>提案日</strong> 2026.07.06</span>
+  </p>
+  <h1 class="hero-title">
+    片付けなきゃ、と思いながら<br>
+    <em>動けずにいる</em>方へ、<br>
+    最初の一歩を届けるLPを。
+  </h1>
+  <p class="hero-lead">
+    ご依頼内容を拝見し、今回のLPが果たすべき役割は「物件を魅力的に見せること」以上に、<br>
+    「相続した実家とどう向き合えばいいか分からない」という不安を、<br>
+    安心して相談できる一歩に変えることだと考えました。<br>
+    以下、その考えに基づいた構成案・実績・お見積もりをご提案いたします。
+  </p>
+</section>
+
+<section class="section reveal">
+  <div class="wrap">
+    <p class="section-eyebrow">課題</p>
+    <div class="section-inner">
+      <h2 class="section-title">ご依頼の背景にある、<br>3つの「動けない理由」</h2>
+      <p class="section-desc">
+        参考サイト（jikkajimai.net）と依頼概要を拝見し、50〜60代・実家を相続された方が抱える不安を、以下のように解像度高く捉えました。
+      </p>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <p class="problem-num">01</p>
+          <p class="problem-head">量の問題ではなく、心の問題</p>
+          <p class="problem-body">片付けが進まないのは「面倒だから」ではなく、思い出の品ひとつひとつに向き合う時間がかかるからです。効率化を急かす言葉は逆効果になります。</p>
+        </div>
+        <div class="problem-card">
+          <p class="problem-num">02</p>
+          <p class="problem-head">不動産の知識がなく、不安が先に立つ</p>
+          <p class="problem-body">売却・相続の手続きに馴染みがなく、「損をするのでは」「変な業者に当たるのでは」という警戒心が、相談への一歩を重くしています。</p>
+        </div>
+        <div class="problem-card">
+          <p class="problem-num">03</p>
+          <p class="problem-head">誰に相談すればいいか分からない</p>
+          <p class="problem-body">解体、片付け、売却、それぞれ専門が違うように見え、「まず何をすればいいか」の入り口が見えていない状態です。</p>
+        </div>
+        <div class="problem-card">
+          <p class="problem-num">04</p>
+          <p class="problem-head">ビフォーアフター写真の使い方が鍵</p>
+          <p class="problem-body">ご用意いただいた写真は「劇的な変化」ではなく「安心して任せられた証拠」として見せることで、相談への心理的ハードルを下げられます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="wrap">
+    <p class="section-eyebrow">構成案</p>
+    <div class="section-inner">
+      <h2 class="section-title">ご提案するLPの流れ</h2>
+      <p class="section-desc">
+        上記の課題感をもとに、以下の6ブロックで構成いたします。単なる情報の羅列ではなく、読み進めるほど不安が解消されていく順序を意識しています。
+      </p>
+      <div class="flow-list">
+        <div class="flow-item">
+          <div class="flow-num">01</div>
+          <div>
+            <p class="flow-name">First View</p>
+            <p class="flow-title">「そのままで、大丈夫です。」</p>
+            <p class="flow-desc">実家の写真と共感のコピーで開始。急かさず、今の状態を否定しないトーンで迎え入れます。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">02</div>
+          <div>
+            <p class="flow-name">共感パート</p>
+            <p class="flow-title">「片付けなきゃ、と分かっていても」</p>
+            <p class="flow-desc">動けない理由に寄り添う一文を置き、「自分のための文章だ」と感じていただきます。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">03</div>
+          <div>
+            <p class="flow-name">解決策の提示</p>
+            <p class="flow-title">整理から売却まで、ひとつの窓口で</p>
+            <p class="flow-desc">「誰に相談すればいいか分からない」を解消する一気通貫の対応範囲を明示します。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">04</div>
+          <div>
+            <p class="flow-name">ビフォーアフター</p>
+            <p class="flow-title">実際にお任せいただいた事例として</p>
+            <p class="flow-desc">ご用意の写真を「変化」ではなく「安心の証拠」として、丁寧なキャプションと共に配置します。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">05</div>
+          <div>
+            <p class="flow-name">ご利用の流れ</p>
+            <p class="flow-title">最初の一歩は、電話一本から</p>
+            <p class="flow-desc">相談のハードルを下げるため、具体的な最初のアクションを明確に提示します。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">06</div>
+          <div>
+            <p class="flow-name">CTA</p>
+            <p class="flow-title">ご相談は、無料です。</p>
+            <p class="flow-desc">電話・フォームの2導線を用意し、世代に合わせて選びやすい形にします。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="wrap">
+    <p class="section-eyebrow">方向性</p>
+    <div class="section-inner">
+      <h2 class="section-title">デザインの方向性</h2>
+      <p class="section-desc">
+        50〜60代の方が主読者であることを踏まえ、和の温かみと信頼感を軸に、読みやすさを最優先に設計します。
+      </p>
+      <div class="swatch-row">
+        <div class="swatch" style="background:#F1EEE3;border:1px solid #D8D0BF;"><span style="color:#5C554C;">生成り紙</span></div>
+        <div class="swatch" style="background:#5F6F52;"><span>苔緑</span></div>
+        <div class="swatch" style="background:#8B5A4B;"><span>古材の赤茶</span></div>
+        <div class="swatch" style="background:#2B2723;"><span>墨色</span></div>
+      </div>
+      <div class="design-grid">
+        <div class="design-item">
+          <p class="design-label">Typography</p>
+          <p class="design-value">見出しは和の温かみある明朝体、本文は視認性の高いゴシック体。文字サイズは通常より一段階大きめに設定します。</p>
+        </div>
+        <div class="design-item">
+          <p class="design-label">Tone</p>
+          <p class="design-value">「売る」ための煽り文句を避け、「相談してよかった」と感じられる誠実な言葉選びを徹底します。</p>
+        </div>
+        <div class="design-item">
+          <p class="design-label">Trust Signal</p>
+          <p class="design-value">実績件数・対応エリア・相談無料である旨を、押しつけがましくない形で複数箇所に配置します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="wrap">
+    <p class="section-eyebrow">実績</p>
+    <div class="section-inner">
+      <h2 class="section-title">関連する制作実績</h2>
+      <p class="section-desc">不動産・住まい領域でのLP制作実績です。</p>
+      <div class="work-list">
+        <a href="https://kairos-epsilon.github.io/real-estate-sale-lp/" target="_blank" class="work-item">
+          <div>
+            <p class="work-name">不動産買取LP</p>
+            <p class="work-tag">real-estate-sale-lp</p>
+          </div>
+          <div class="work-arrow">→</div>
+        </a>
+        <a href="https://kairos-epsilon.github.io/reform-lp/" target="_blank" class="work-item">
+          <div>
+            <p class="work-name">リフォームLP</p>
+            <p class="work-tag">reform-lp</p>
+          </div>
+          <div class="work-arrow">→</div>
+        </a>
+        <a href="https://kairos-epsilon.github.io/kairos-portfolio/" target="_blank" class="work-item">
+          <div>
+            <p class="work-name">LP・コーポレート総合実績</p>
+            <p class="work-tag">kairos-portfolio</p>
+          </div>
+          <div class="work-arrow">→</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="wrap">
+    <p class="section-eyebrow">見積</p>
+    <div class="section-inner">
+      <h2 class="section-title">お見積もり</h2>
+      <div class="quote-box">
+        <div class="quote-row">
+          <span class="quote-label">企画・デザイン構成</span>
+          <span class="quote-value">20,000円</span>
+        </div>
+        <div class="quote-row">
+          <span class="quote-label">LP制作（デザイン＋コーディング／1ページ・レスポンシブ）</span>
+          <span class="quote-value">100,000円</span>
+        </div>
+        <div class="quote-row">
+          <span class="quote-label">ビフォーアフター写真の編集・配置調整</span>
+          <span class="quote-value">10,000円</span>
+        </div>
+        <div class="quote-total">
+          <span class="quote-label">合計</span>
+          <span class="quote-value">130,000円</span>
+        </div>
+        <p class="quote-note">
+          納品形式：HTML／CSS一式　制作期間：ご契約後10〜14日を想定
+        </p>
+      </div>
+      <p class="section-desc" style="margin-top:40px;margin-bottom:16px;">今後ご相談いただける可能性がある内容についても、対応可能です。</p>
+      <ul class="extra-list">
+        <li>本件のABテスト用・別バージョンLP制作</li>
+        <li>別エリア向けLP（ABテスト用2枚）制作</li>
+        <li>会社ホームページの改修</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="closing reveal">
+  <div class="wrap">
+    <h2 class="closing-title">「相談してよかった」で<br>終わるLPを、ご一緒に。</h2>
+    <p class="closing-desc">
+      ご不明な点、構成へのご要望など、どのようなことでもお気軽にメッセージにてお知らせください。
+    </p>
+    <p class="closing-desc">
+      いただいた素材と参考サイトの意図を大切に、丁寧に形にしてまいります。
+    </p>
+    <p class="closing-sign">Kairos Web Production</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Kairos Web Production. This proposal is prepared exclusively for cranes-re.
+</footer>
+
+<script>
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
+},{threshold:0.15});
+revealEls.forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
